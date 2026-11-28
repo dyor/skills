@@ -1,7 +1,7 @@
 ---
 name: dyor-knowledge-base
 description: A summary of all names and descriptions of skills in the dyor/skills repository, used to guide importing relevant skills.
-version: 1.8.1
+version: 1.9.0
 ---
 
 # Skill: dyor-knowledge-base
@@ -68,6 +68,10 @@ This skill acts as a repository of knowledge about available skills in the `dyor
 - **`execute-and-report-journey`**
   - **Description**: Executes a Journey test, validates UI, captures screenshots, and maintains a live Markdown report of its progress with Before/After image comparisons.
   - **URL**: `https://github.com/dyor/skills/tree/main/execute-and-report-journey`
+
+- **`free-storage`** (Mac only)
+  - **Description**: Recovers disk space on a developer's Mac, where the space is in many medium-sized files (build folders, caches, simulators, old toolchains). Scans and reports first, clears only what can be rebuilt or downloaded again, backs up release files, and can automatically remove Kotlin/Native compilers no project uses when a new one is installed. Say "free up storage".
+  - **URL**: `https://github.com/dyor/skills/tree/main/free-storage`
 
 - **`generate-code-review`**
   - **Description**: Generates a comprehensive Markdown Change Review document by aggregating journey reports, grading contexts, key architectural decisions, and a pre-publishing checklist. Features optional Git integration and scope-based historical summaries.
