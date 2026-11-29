@@ -1,7 +1,7 @@
 ---
 name: dyor-knowledge-base
 description: A summary of all names and descriptions of skills in the dyor/skills repository, used to guide importing relevant skills.
-version: 1.9.0
+version: 1.10.0
 ---
 
 # Skill: dyor-knowledge-base
@@ -92,6 +92,10 @@ This skill acts as a repository of knowledge about available skills in the `dyor
 - **`journey-writing-skill`**
   - **Description**: Use this skill when you need to test or validate app behavior, write an Android Studio Journey, automate UI testing, or define user flow validation requirements.
   - **URL**: `https://github.com/dyor/skills/tree/main/journey-writing-skill`
+
+- **`low-memory-mac-builds`** (Mac only)
+  - **Description**: One heavy job at a time on an 8 GB Mac: Gradle and Xcode builds, uploads, the Android emulator and the iOS simulator don't overlap. Includes a read-only `preflight.sh` that says whether to start or wait, and a serial order for checking a change on Android and iOS.
+  - **URL**: `https://github.com/dyor/skills/tree/main/low-memory-mac-builds`
 
 - **`migration-workflow-directives`**
   - **Description**: Core directives for managing an autonomous migration project. Enforces a strict Test-Driven Development (TDD) loop, Autonomous Execution, and Zero Permission constraints.
